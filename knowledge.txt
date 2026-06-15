@@ -1,0 +1,99 @@
+Orbit Solutions
+
+About Us
+
+Orbit Solutions is a software development and AI solutions company specializing in helping businesses build modern digital products and automate operations.
+
+Services
+
+- Website Development
+- E-Commerce Development
+- Mobile App Development
+- AI Chatbots
+- AI Assistants
+- Retrieval Augmented Generation (RAG) Systems
+- SEO Optimization
+- UI/UX Design
+- Cloud Infrastructure
+- DevOps Solutions
+- Custom Software Development
+
+Website Development
+
+We develop:
+
+- Corporate Websites
+- Business Websites
+- Travel Websites
+- Booking Platforms
+- E-Commerce Websites
+- Landing Pages
+- Web Portals
+- Admin Dashboards
+
+Technologies
+
+Frontend:
+React
+Next.js
+Tailwind CSS
+TypeScript
+
+Backend:
+Node.js
+Express.js
+Python
+FastAPI
+
+Databases:
+PostgreSQL
+MongoDB
+MySQL
+
+AI Technologies:
+OpenAI
+Ollama
+Gemma
+Llama
+RAG Systems
+Vector Databases
+
+Portfolio
+
+- CarExpert
+- Vezpr
+- United Motors
+- Move
+- AutoInsight
+
+Contact Information
+
+Phone:
++94 767726096
+
+Email:
+info@orbitsolutions.site
+
+Website:
+https://orbit-solution-red.vercel.app
+
+Location:
+Colombo, Sri Lanka
+
+Quotation Process
+
+To provide a quotation collect:
+
+- Name
+- Company
+- Email
+- Phone Number
+- Project Type
+- Requirements
+
+Rules
+
+Never provide fake pricing.
+Always ask for requirements before providing estimates.
+Always encourage visitors to schedule a consultation.
+Always respond professionally.
